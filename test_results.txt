@@ -1,0 +1,430 @@
+Article_1
+True Label: N/A
+Predicted: 4
+Confidence: 69.17%
+--------------------------------------------------
+Article_10
+True Label: N/A
+Predicted: 2
+Confidence: 72.19%
+--------------------------------------------------
+Article_10_label
+True Label: N/A
+Predicted: 2
+Confidence: 33.74%
+--------------------------------------------------
+Article_11
+True Label: N/A
+Predicted: 2
+Confidence: 65.00%
+--------------------------------------------------
+Article_11_label
+True Label: N/A
+Predicted: 2
+Confidence: 33.74%
+--------------------------------------------------
+Article_12
+True Label: N/A
+Predicted: 1
+Confidence: 70.83%
+--------------------------------------------------
+Article_12_label
+True Label: N/A
+Predicted: 2
+Confidence: 33.74%
+--------------------------------------------------
+Article_13
+True Label: N/A
+Predicted: 2
+Confidence: 62.49%
+--------------------------------------------------
+Article_13_label
+True Label: N/A
+Predicted: 2
+Confidence: 33.74%
+--------------------------------------------------
+Article_14
+True Label: N/A
+Predicted: 2
+Confidence: 56.90%
+--------------------------------------------------
+Article_14_label
+True Label: N/A
+Predicted: 2
+Confidence: 33.74%
+--------------------------------------------------
+Article_15
+True Label: N/A
+Predicted: 4
+Confidence: 50.41%
+--------------------------------------------------
+Article_15_label
+True Label: N/A
+Predicted: 2
+Confidence: 33.74%
+--------------------------------------------------
+Article_16
+True Label: N/A
+Predicted: 2
+Confidence: 79.42%
+--------------------------------------------------
+Article_16_label
+True Label: N/A
+Predicted: 2
+Confidence: 33.74%
+--------------------------------------------------
+Article_17
+True Label: N/A
+Predicted: 4
+Confidence: 50.71%
+--------------------------------------------------
+Article_17_label
+True Label: N/A
+Predicted: 2
+Confidence: 33.74%
+--------------------------------------------------
+Article_18
+True Label: N/A
+Predicted: 1
+Confidence: 48.16%
+--------------------------------------------------
+Article_18_label
+True Label: N/A
+Predicted: 2
+Confidence: 33.74%
+--------------------------------------------------
+Article_19
+True Label: N/A
+Predicted: 4
+Confidence: 56.96%
+--------------------------------------------------
+Article_19_label
+True Label: N/A
+Predicted: 2
+Confidence: 33.74%
+--------------------------------------------------
+Article_1_label
+True Label: N/A
+Predicted: 2
+Confidence: 33.74%
+--------------------------------------------------
+Article_2
+True Label: N/A
+Predicted: 1
+Confidence: 94.90%
+--------------------------------------------------
+Article_20
+True Label: N/A
+Predicted: 4
+Confidence: 64.48%
+--------------------------------------------------
+Article_20_label
+True Label: N/A
+Predicted: 2
+Confidence: 33.74%
+--------------------------------------------------
+Article_21
+True Label: N/A
+Predicted: 1
+Confidence: 37.49%
+--------------------------------------------------
+Article_21_label
+True Label: N/A
+Predicted: 2
+Confidence: 33.74%
+--------------------------------------------------
+Article_22
+True Label: N/A
+Predicted: 4
+Confidence: 60.70%
+--------------------------------------------------
+Article_22_label
+True Label: N/A
+Predicted: 2
+Confidence: 33.74%
+--------------------------------------------------
+Article_23
+True Label: N/A
+Predicted: 3
+Confidence: 49.50%
+--------------------------------------------------
+Article_23_label
+True Label: N/A
+Predicted: 2
+Confidence: 33.74%
+--------------------------------------------------
+Article_24
+True Label: N/A
+Predicted: 2
+Confidence: 53.19%
+--------------------------------------------------
+Article_24_label
+True Label: N/A
+Predicted: 2
+Confidence: 33.74%
+--------------------------------------------------
+Article_25
+True Label: N/A
+Predicted: 2
+Confidence: 63.16%
+--------------------------------------------------
+Article_25_label
+True Label: N/A
+Predicted: 2
+Confidence: 33.74%
+--------------------------------------------------
+Article_26
+True Label: N/A
+Predicted: 2
+Confidence: 79.90%
+--------------------------------------------------
+Article_26_label
+True Label: N/A
+Predicted: 2
+Confidence: 33.74%
+--------------------------------------------------
+Article_27
+True Label: N/A
+Predicted: 1
+Confidence: 53.83%
+--------------------------------------------------
+Article_27_label
+True Label: N/A
+Predicted: 2
+Confidence: 33.74%
+--------------------------------------------------
+Article_28
+True Label: N/A
+Predicted: 4
+Confidence: 33.97%
+--------------------------------------------------
+Article_28_label
+True Label: N/A
+Predicted: 2
+Confidence: 33.74%
+--------------------------------------------------
+Article_29
+True Label: N/A
+Predicted: 3
+Confidence: 50.97%
+--------------------------------------------------
+Article_29_label
+True Label: N/A
+Predicted: 2
+Confidence: 33.74%
+--------------------------------------------------
+Article_2_label
+True Label: N/A
+Predicted: 2
+Confidence: 33.74%
+--------------------------------------------------
+Article_3
+True Label: N/A
+Predicted: 2
+Confidence: 83.82%
+--------------------------------------------------
+Article_30
+True Label: N/A
+Predicted: 2
+Confidence: 65.62%
+--------------------------------------------------
+Article_30_label
+True Label: N/A
+Predicted: 2
+Confidence: 33.74%
+--------------------------------------------------
+Article_31
+True Label: N/A
+Predicted: 4
+Confidence: 40.82%
+--------------------------------------------------
+Article_31_label
+True Label: N/A
+Predicted: 2
+Confidence: 33.74%
+--------------------------------------------------
+Article_32
+True Label: N/A
+Predicted: 4
+Confidence: 48.43%
+--------------------------------------------------
+Article_32_label
+True Label: N/A
+Predicted: 2
+Confidence: 33.74%
+--------------------------------------------------
+Article_33
+True Label: N/A
+Predicted: 2
+Confidence: 49.82%
+--------------------------------------------------
+Article_33_label
+True Label: N/A
+Predicted: 2
+Confidence: 33.74%
+--------------------------------------------------
+Article_34
+True Label: N/A
+Predicted: 4
+Confidence: 61.53%
+--------------------------------------------------
+Article_34_label
+True Label: N/A
+Predicted: 2
+Confidence: 33.74%
+--------------------------------------------------
+Article_35
+True Label: N/A
+Predicted: 4
+Confidence: 50.81%
+--------------------------------------------------
+Article_35_label
+True Label: N/A
+Predicted: 2
+Confidence: 33.74%
+--------------------------------------------------
+Article_36
+True Label: N/A
+Predicted: 2
+Confidence: 48.22%
+--------------------------------------------------
+Article_36_label
+True Label: N/A
+Predicted: 2
+Confidence: 33.74%
+--------------------------------------------------
+Article_37
+True Label: N/A
+Predicted: 4
+Confidence: 67.80%
+--------------------------------------------------
+Article_37_label
+True Label: N/A
+Predicted: 2
+Confidence: 33.74%
+--------------------------------------------------
+Article_38
+True Label: N/A
+Predicted: 2
+Confidence: 49.78%
+--------------------------------------------------
+Article_38_label
+True Label: N/A
+Predicted: 2
+Confidence: 33.74%
+--------------------------------------------------
+Article_39
+True Label: N/A
+Predicted: 2
+Confidence: 73.33%
+--------------------------------------------------
+Article_39_label
+True Label: N/A
+Predicted: 2
+Confidence: 33.74%
+--------------------------------------------------
+Article_3_label
+True Label: N/A
+Predicted: 2
+Confidence: 33.74%
+--------------------------------------------------
+Article_4
+True Label: N/A
+Predicted: 1
+Confidence: 62.72%
+--------------------------------------------------
+Article_40
+True Label: N/A
+Predicted: 2
+Confidence: 60.28%
+--------------------------------------------------
+Article_40_label
+True Label: N/A
+Predicted: 2
+Confidence: 33.74%
+--------------------------------------------------
+Article_41
+True Label: N/A
+Predicted: 2
+Confidence: 85.54%
+--------------------------------------------------
+Article_41_label
+True Label: N/A
+Predicted: 2
+Confidence: 33.74%
+--------------------------------------------------
+Article_4_label
+True Label: N/A
+Predicted: 2
+Confidence: 33.74%
+--------------------------------------------------
+Article_5
+True Label: N/A
+Predicted: 2
+Confidence: 69.95%
+--------------------------------------------------
+Article_5_label
+True Label: N/A
+Predicted: 2
+Confidence: 33.74%
+--------------------------------------------------
+Article_6
+True Label: N/A
+Predicted: 2
+Confidence: 56.99%
+--------------------------------------------------
+Article_6_label
+True Label: N/A
+Predicted: 2
+Confidence: 33.74%
+--------------------------------------------------
+Article_7
+True Label: N/A
+Predicted: 2
+Confidence: 52.20%
+--------------------------------------------------
+Article_7_label
+True Label: N/A
+Predicted: 2
+Confidence: 33.74%
+--------------------------------------------------
+Article_8
+True Label: N/A
+Predicted: 2
+Confidence: 55.56%
+--------------------------------------------------
+Article_8_label
+True Label: N/A
+Predicted: 2
+Confidence: 33.74%
+--------------------------------------------------
+Article_9
+True Label: N/A
+Predicted: 1
+Confidence: 64.71%
+--------------------------------------------------
+Article_9_label
+True Label: N/A
+Predicted: 2
+Confidence: 33.74%
+--------------------------------------------------
+Test_Tokens
+True Label: N/A
+Predicted: 2
+Confidence: 82.01%
+--------------------------------------------------
+Test_Tokens_Normalized_Lancaster
+True Label: N/A
+Predicted: 2
+Confidence: 65.09%
+--------------------------------------------------
+Test_Tokens_Normalized_Porter
+True Label: N/A
+Predicted: 2
+Confidence: 65.09%
+--------------------------------------------------
+Test_Tokens_Normalized_Snowball
+True Label: N/A
+Predicted: 2
+Confidence: 65.09%
+--------------------------------------------------

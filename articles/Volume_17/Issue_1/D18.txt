@@ -1,0 +1,4 @@
+Title : Impact analysis of platform positioning and orientation error on warship weapon target strike
+
+Abstract :
+In order to evaluate the weapon strike effect in the joint of ship formation, this paper discusses the influence of platform positioning and orientation error on weapon strike effect. Based on the mathematical model, the damage expectation of platform positioning and orientation error, the long-range strike accuracy of shipboard missile and the target indicating accuracy of cross-platform are analyzed quantitatively. The model includes weapon strike likelihood, the navigation positioning error model and error transfer model of ship platform. The simulation was be perform in MATLAB environment. The larger the positioning and orientation error is, the more cross platform target sign error will increase. And the acquisition probability and weapon strike effect of missile long-range attack will reduce.

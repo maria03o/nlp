@@ -1,0 +1,1 @@
+Title : Correction to: Emotion recognition of speech signal using Taylor series and deep belief network based classification

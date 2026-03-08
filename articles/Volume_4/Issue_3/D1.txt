@@ -1,0 +1,4 @@
+Title : Learning classifier systems to evolve classification rules for systems of memory constrained components
+
+Abstract :
+In this paper we study how to solve classification problems in computing systems that consist of distributed, memory constrained components. Interacting Pittsburgh-style Learning Classifier Systems are used to generate sets of classification rules that can be deployed on the components. We show that this approach distributes the knowledge and enables the components to solve complex classification problems in cooperation. We study the structure and properties of the evolved rule sets and analyse the way the components share their knowledge. Moreover, we investigate the influence of different communication topologies and the introduction of communication costs on the emerging patterns of cooperation and on the classification performance of the whole system.

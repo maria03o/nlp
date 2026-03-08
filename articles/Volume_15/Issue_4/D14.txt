@@ -1,0 +1,4 @@
+Title : Construction of cascaded depth model based on boosting feature selection and classification
+
+Abstract :
+Artificial intelligence is an important research direction in the field of computer science. Its vision is to better understand the world around us. In this paper, the specific feature transformation, feature selection and classifier algorithm used in the framework are studied and analyzed, and a cascade depth model is constructed. Through detailed analysis of the feature transformation, feature selection and classification methods used in the framework, an effective cascade depth model based on feature extraction and feature selection is successfully implemented, and the effectiveness of the proposed feature combination method is verified.
